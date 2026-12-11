@@ -1,0 +1,77 @@
+{
+  "track_id": "paul_ricard",
+  "track_names": [
+    "Circuit Paul Ricard",
+    "Paul Ricard",
+    "Le Castellet"
+  ],
+  "track_length_m": 5842.0,
+  "cues": [
+    {
+      "cue_id": "t1_verriere_brake",
+      "anchor_dist_m": 710.0,
+      "trigger_lead_m": 205.0,
+      "category": "braking",
+      "corner_name": "Chicana Entrada",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cien antes de la chicana, tercera.",
+      "hud_text": "Izquierda · Frena cartel 100m · 3ª · Trail braking",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t3_hotel_brake",
+      "anchor_dist_m": 1240.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Enlazada Lenta",
+      "spoken_text": "Apegate a la derecha y frena en el cartel de cincuenta, segunda hacia la recta.",
+      "hud_text": "Derecha · Frena 50m · 2ª · Vertice tardio a recta",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t8_mistral_chicane_brake",
+      "anchor_dist_m": 2740.0,
+      "trigger_lead_m": 230.0,
+      "category": "braking",
+      "corner_name": "Chicana Recta Larga",
+      "spoken_text": "Apegate a la izquierda y frena fuerte en el cartel de ciento cincuenta antes de la chicana, segunda.",
+      "hud_text": "Izquierda · Frena cartel 150m · 2ª · Trail braking a derecha",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t10_signes_brake",
+      "anchor_dist_m": 3890.0,
+      "trigger_lead_m": 180.0,
+      "category": "braking",
+      "corner_name": "Curva Rapida Derecha",
+      "spoken_text": "Apegate a la izquierda, toque suave de freno al entrar, cuarta a quinta.",
+      "hud_text": "Izquierda · Freno ligero · 4ª/5ª · Curva rapida",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t11_beausset_brake",
+      "anchor_dist_m": 4280.0,
+      "trigger_lead_m": 185.0,
+      "category": "braking",
+      "corner_name": "Curva Larga Derecha",
+      "spoken_text": "Apegate a la izquierda y frena en apoyo con trail braking largo, segunda.",
+      "hud_text": "Izquierda · Trail braking largo · 2ª/3ª · Doble vertice",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t14_pont_brake",
+      "anchor_dist_m": 5190.0,
+      "trigger_lead_m": 175.0,
+      "category": "braking",
+      "corner_name": "Ultima Curva",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cien, segunda hacia la recta.",
+      "hud_text": "Izquierda · Frena cartel 100m · 2ª · Sal a fondo a meta",
+      "target_gear": 2,
+      "target_lateral": "left"
+    }
+  ]
+}

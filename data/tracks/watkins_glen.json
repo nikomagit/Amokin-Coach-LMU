@@ -1,0 +1,154 @@
+{
+  "track_id": "watkins_glen",
+  "track_names": [
+    "Watkins Glen International",
+    "Watkins Glen",
+    "WatkinsGlen"
+  ],
+  "track_length_m": 5454.87,
+  "cues": [
+    {
+      "cue_id": "c1_brake",
+      "anchor_dist_m": 210.0,
+      "trigger_lead_m": 195.0,
+      "category": "braking",
+      "corner_name": "Curva derecha inicial",
+      "spoken_text": "Apegate a la izquierda y frena fuerte en el cartel para derecha en bajada, segunda aprovechando el peralte.",
+      "hud_text": "Izquierda · Frena fuerte · 2ª · Aprovecha peralte interior",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c1_exit",
+      "anchor_dist_m": 430.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida curva 1",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo subiendo las eses rapidas.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo en subida",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c2_brake",
+      "anchor_dist_m": 1809.0,
+      "trigger_lead_m": 215.0,
+      "category": "braking",
+      "corner_name": "Chicana rapida fin de recta",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel antes de la chicana rapida, tercera atacando los pianos.",
+      "hud_text": "Izquierda · Frena antes de chicana · 3ª · Ataca pianos",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c2_exit",
+      "anchor_dist_m": 2050.0,
+      "trigger_lead_m": 55.0,
+      "category": "exit",
+      "corner_name": "Salida chicana rapida",
+      "spoken_text": "Sal pegado al piano izquierdo y abrete luego a la derecha.",
+      "hud_text": "Sal al piano izquierdo -> cruza a derecha",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c3_brake",
+      "anchor_dist_m": 2657.0,
+      "trigger_lead_m": 185.0,
+      "category": "trail_braking",
+      "corner_name": "Curvon largo peraltado derecha",
+      "spoken_text": "Apegate a la derecha y frena medio para curvon largo a la derecha, tercera con trail braking sostenido.",
+      "hud_text": "Derecha · Frena medio · 3ª · Trail braking sostenido",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c3_exit",
+      "anchor_dist_m": 2855.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida curvon peraltado",
+      "spoken_text": "Sal pegado al piano izquierdo y mantente a la izquierda para bajar frenando.",
+      "hud_text": "Sal al piano izquierdo · Quedate a la izquierda",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c4_brake",
+      "anchor_dist_m": 3158.0,
+      "trigger_lead_m": 175.0,
+      "category": "braking",
+      "corner_name": "Curva izquierda en bajada",
+      "spoken_text": "Apegate a la izquierda, frena en bajada para izquierda amplia, tercera y deja fluir el auto.",
+      "hud_text": "Izquierda · Frena en bajada · 3ª · Buena rotacion",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c4_exit",
+      "anchor_dist_m": 3355.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida izquierda bajada",
+      "spoken_text": "Sal pegado al piano derecho y vuelve a la izquierda antes de la siguiente subida.",
+      "hud_text": "Sal al piano derecho -> vuelve a izquierda",
+      "target_gear": 4,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c5_brake",
+      "anchor_dist_m": 3878.0,
+      "trigger_lead_m": 185.0,
+      "category": "braking",
+      "corner_name": "Horquilla derecha en subida",
+      "spoken_text": "Apegate a la izquierda y frena fuerte en subida para horquilla a la derecha, segunda marcha.",
+      "hud_text": "Izquierda · Frena fuerte en subida · 2ª · Horquilla derecha",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c6_brake",
+      "anchor_dist_m": 4234.0,
+      "trigger_lead_m": 145.0,
+      "category": "braking",
+      "corner_name": "Curva izquierda media",
+      "spoken_text": "Apegate a la derecha y frena medio para curva a la izquierda, segunda buscando buena salida.",
+      "hud_text": "Derecha · Frena medio · 2ª · Izquierda media",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c6_exit",
+      "anchor_dist_m": 4380.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida izquierda media",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando hacia las dos ultimas derechas.",
+      "hud_text": "Sal al piano izquierdo · Prepara derechas",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c7_brake",
+      "anchor_dist_m": 4931.0,
+      "trigger_lead_m": 160.0,
+      "category": "braking",
+      "corner_name": "Ultima derecha a recta",
+      "spoken_text": "Apegate a la izquierda y frena suave para ultima derecha rapida, tercera abriendo gas temprano.",
+      "hud_text": "Izquierda · Frena suave · 3ª · Gas temprano a recta",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c7_exit",
+      "anchor_dist_m": 5100.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida a recta de meta",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo hacia meta.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "left"
+    }
+  ]
+}

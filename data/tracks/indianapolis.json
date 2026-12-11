@@ -1,0 +1,133 @@
+{
+  "track_id": "indianapolis",
+  "track_names": [
+    "Indianapolis Road Course",
+    "Indianapolis Motor Speedway",
+    "Indianapolis",
+    "Indy Road Course"
+  ],
+  "track_length_m": 3905.04,
+  "cues": [
+    {
+      "cue_id": "c1_brake",
+      "anchor_dist_m": 475.0,
+      "trigger_lead_m": 210.0,
+      "category": "braking",
+      "corner_name": "Frenada fuerte derecha inicial",
+      "spoken_text": "Apegate a la izquierda y frena muy fuerte al final de la recta para derecha cerrada, primera marcha.",
+      "hud_text": "Izquierda · Frena muy fuerte · 1ª · Derecha cerrada",
+      "target_gear": 1,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c1_exit",
+      "anchor_dist_m": 715.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida curva 1",
+      "spoken_text": "Sal pegado al piano izquierdo y abrite al centro para el siguiente giro.",
+      "hud_text": "Sal al piano izquierdo · Abre al centro",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c2_brake",
+      "anchor_dist_m": 967.0,
+      "trigger_lead_m": 140.0,
+      "category": "braking",
+      "corner_name": "Derecha media enlazada",
+      "spoken_text": "Desde el centro frena medio hacia la derecha y enlaza rapido a la izquierda, segunda.",
+      "hud_text": "Centro · Frena medio · 2ª · Enlaza derecha-izquierda",
+      "target_gear": 2,
+      "target_lateral": "center"
+    },
+    {
+      "cue_id": "c2_exit",
+      "anchor_dist_m": 1135.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida enlazada trasera",
+      "spoken_text": "Sal abierto a la derecha acelerando a fondo hacia la recta trasera.",
+      "hud_text": "Sal a derecha · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c3_brake",
+      "anchor_dist_m": 1942.0,
+      "trigger_lead_m": 205.0,
+      "category": "braking",
+      "corner_name": "Horquilla izquierda recta trasera",
+      "spoken_text": "Apegate a la derecha y frena muy fuerte para horquilla a la izquierda, segunda con trail braking.",
+      "hud_text": "Derecha · Frena muy fuerte · 2ª · Horquilla izquierda",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c3_exit",
+      "anchor_dist_m": 2135.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida horquilla izquierda",
+      "spoken_text": "Sal pegado al piano derecho y prepara el cambio de lado a izquierda.",
+      "hud_text": "Sal al piano derecho · Cruza a izquierda",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c4_brake",
+      "anchor_dist_m": 2374.0,
+      "trigger_lead_m": 115.0,
+      "category": "braking",
+      "corner_name": "Curva derecha interior",
+      "spoken_text": "Apegate a la izquierda, frenada corta para derecha media, segunda sin pasarte del vertice.",
+      "hud_text": "Izquierda · Frena corto · 2ª · Vertice cerrado",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c4_exit",
+      "anchor_dist_m": 2490.0,
+      "trigger_lead_m": 45.0,
+      "category": "exit",
+      "corner_name": "Salida curva derecha",
+      "spoken_text": "Sal fluido por el centro y vuelve a la izquierda para la siguiente frenada.",
+      "hud_text": "Sal al centro · Vuelve a la izquierda",
+      "target_gear": 3,
+      "target_lateral": "center"
+    },
+    {
+      "cue_id": "c5_brake",
+      "anchor_dist_m": 2965.0,
+      "trigger_lead_m": 175.0,
+      "category": "braking",
+      "corner_name": "Frenada fuerte penultima derecha",
+      "spoken_text": "Apegate a la izquierda y frena fuerte para derecha cerrada, segunda buscando buena colocacion.",
+      "hud_text": "Izquierda · Frena fuerte · 2ª · Penultima derecha",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c6_brake",
+      "anchor_dist_m": 3169.0,
+      "trigger_lead_m": 105.0,
+      "category": "braking",
+      "corner_name": "Ultima izquierda a meta",
+      "spoken_text": "Apegate a la derecha, freno corto para ultima izquierda, segunda abriendo gas temprano.",
+      "hud_text": "Derecha · Freno corto · 2ª · Gas temprano a recta",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c6_exit",
+      "anchor_dist_m": 3310.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida a recta principal",
+      "spoken_text": "Sal abierto a la derecha acelerando a fondo hacia la recta principal.",
+      "hud_text": "Sal abierto a derecha · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "right"
+    }
+  ]
+}

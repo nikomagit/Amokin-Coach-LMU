@@ -1,0 +1,89 @@
+{
+  "track_id": "portimao",
+  "track_names": [
+    "Algarve International Circuit",
+    "Algarve International Circuit (Portimão)",
+    "Portimao",
+    "Portimão"
+  ],
+  "track_length_m": 4653.0,
+  "cues": [
+    {
+      "cue_id": "t1_brake",
+      "anchor_dist_m": 585.0,
+      "trigger_lead_m": 205.0,
+      "category": "braking",
+      "corner_name": "Derecha Rapida 1",
+      "spoken_text": "Apegate a la izquierda y frena fuerte en el cartel de cien, segunda con trail braking.",
+      "hud_text": "Izquierda · Frena cartel 100m · 2ª/3ª · Trail braking al vertice",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t3_hairpin_brake",
+      "anchor_dist_m": 1030.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Horquilla Derecha",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cien antes de la horquilla, segunda.",
+      "hud_text": "Izquierda · Frena cartel 100m · 2ª · Abre salida a izquierda",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t5_vip_hairpin_brake",
+      "anchor_dist_m": 1690.0,
+      "trigger_lead_m": 195.0,
+      "category": "braking",
+      "corner_name": "Horquilla Bajada",
+      "spoken_text": "Apegate a la derecha en bajada y frena antes del cartel de cien, primera.",
+      "hud_text": "Derecha · Frena en bajada antes 100m · 1ª · Trail braking",
+      "target_gear": 1,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t8_brake",
+      "anchor_dist_m": 2580.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Derecha Ciega",
+      "spoken_text": "Apegate a la izquierda y frena recto antes de la cresta, segunda.",
+      "hud_text": "Izquierda · Frena antes de la cresta · 2ª",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t10_brake",
+      "anchor_dist_m": 3080.0,
+      "trigger_lead_m": 155.0,
+      "category": "braking",
+      "corner_name": "Bajada Larga",
+      "spoken_text": "Apegate a la izquierda y frena en bajada en el cartel de cincuenta, tercera.",
+      "hud_text": "Izquierda · Frena en bajada 50m · 3ª · Trail braking largo",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t13_brake",
+      "anchor_dist_m": 3590.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Horquilla Media",
+      "spoken_text": "Apegate a la izquierda y frena firme en el cartel de cien, segunda.",
+      "hud_text": "Izquierda · Frena cartel 100m · 2ª · Sal abierto a derecha",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t15_last_corner",
+      "anchor_dist_m": 4140.0,
+      "trigger_lead_m": 160.0,
+      "category": "line",
+      "corner_name": "Curvon Final",
+      "spoken_text": "Apegate a la izquierda y acelera pronto en cuarta hacia la recta.",
+      "hud_text": "Izquierda · Controla gas sin subvirar a meta",
+      "target_gear": 4,
+      "target_lateral": "left"
+    }
+  ]
+}

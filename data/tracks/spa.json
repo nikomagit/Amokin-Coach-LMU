@@ -1,0 +1,155 @@
+{
+  "track_id": "spa",
+  "track_names": [
+    "Circuit de Spa-Francorchamps",
+    "Spa-Francorchamps",
+    "Spa",
+    "Spa 2023"
+  ],
+  "track_length_m": 6981.6,
+  "cues": [
+    {
+      "cue_id": "c1_brake",
+      "anchor_dist_m": 151.0,
+      "trigger_lead_m": 175.0,
+      "category": "braking",
+      "corner_name": "Horquilla derecha inicial",
+      "spoken_text": "Apegate a la izquierda y frena fuerte para horquilla cerrada a la derecha, primera marcha.",
+      "hud_text": "Izquierda · Frena fuerte · 1ª · Horquilla cerrada",
+      "target_gear": 1,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c1_exit",
+      "anchor_dist_m": 340.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida horquilla bajada",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo cuesta abajo.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c2_brake",
+      "anchor_dist_m": 2161.0,
+      "trigger_lead_m": 220.0,
+      "category": "braking",
+      "corner_name": "Chicana fin de recta",
+      "spoken_text": "Apegate a la derecha al final de la recta larga y frena fuerte antes de la chicana, segunda con trail braking.",
+      "hud_text": "Derecha · Frena fuerte fin de recta · 2ª · Trail braking",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c2_exit",
+      "anchor_dist_m": 2420.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida chicana",
+      "spoken_text": "Sal pegado al piano izquierdo para abrir el giro siguiente.",
+      "hud_text": "Sal al piano izquierdo · Prepara bajada",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c3_brake",
+      "anchor_dist_m": 2796.0,
+      "trigger_lead_m": 165.0,
+      "category": "trail_braking",
+      "corner_name": "Derecha larga en bajada",
+      "spoken_text": "Apegate a la izquierda y frena hacia derecha larga en bajada, segunda sosteniendo trail braking al vertice.",
+      "hud_text": "Izquierda · Frena en bajada · 2ª · Trail braking largo",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c4_brake",
+      "anchor_dist_m": 3094.0,
+      "trigger_lead_m": 115.0,
+      "category": "braking",
+      "corner_name": "Izquierda rapida",
+      "spoken_text": "Apegate a la derecha, toque de freno hacia la izquierda, tercera y busca buen ritmo.",
+      "hud_text": "Derecha · Toque de freno · 3ª · Izquierda media",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c5_brake",
+      "anchor_dist_m": 3595.0,
+      "trigger_lead_m": 185.0,
+      "category": "trail_braking",
+      "corner_name": "Doble izquierda rapida",
+      "spoken_text": "Apegate a la derecha y frena suave entrando a la doble izquierda rapida, cuarta con trail braking.",
+      "hud_text": "Derecha · Frena suave · 4ª · Doble izquierda rapida",
+      "target_gear": 4,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c5_exit",
+      "anchor_dist_m": 3780.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida doble izquierda",
+      "spoken_text": "Sal abierto aprovechando el piano derecho sin pasarte.",
+      "hud_text": "Sal al piano derecho · Gas progresivo",
+      "target_gear": 4,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c6_brake",
+      "anchor_dist_m": 4257.0,
+      "trigger_lead_m": 195.0,
+      "category": "braking",
+      "corner_name": "Chicana rapida derecha-izquierda",
+      "spoken_text": "Apegate a la izquierda y frena fuerte en el cartel para derecha-izquierda, tercera con salida limpia.",
+      "hud_text": "Izquierda · Frena fuerte · 3ª · Chicana fluida",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c7_brake",
+      "anchor_dist_m": 4727.0,
+      "trigger_lead_m": 155.0,
+      "category": "braking",
+      "corner_name": "Derecha a recta trasera",
+      "spoken_text": "Apegate a la izquierda y frena hacia la derecha rapida, tercera priorizando la traccion de salida.",
+      "hud_text": "Izquierda · Frena medio · 3ª · Prioriza salida",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c7_exit",
+      "anchor_dist_m": 4885.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida hacia recta larga",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo hacia la recta larga.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c8_brake",
+      "anchor_dist_m": 6471.0,
+      "trigger_lead_m": 220.0,
+      "category": "braking",
+      "corner_name": "Chicana final",
+      "spoken_text": "Apegate a la izquierda y frena muy fuerte antes de la chicana final, primera marcha con trail braking.",
+      "hud_text": "Izquierda · Frena muy fuerte · 1ª · Chicana final",
+      "target_gear": 1,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c8_exit",
+      "anchor_dist_m": 6695.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida chicana final",
+      "spoken_text": "Sal pegado al piano derecho acelerando a fondo hacia meta.",
+      "hud_text": "Sal al piano derecho · Gas a fondo",
+      "target_gear": 3,
+      "target_lateral": "right"
+    }
+  ]
+}

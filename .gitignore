@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/audio_cache/
+data/config.json
+data/live_monitor.log
+data/reference_laps/*_best.json
+*.log
+*.egg-info/
+dist/
+build/

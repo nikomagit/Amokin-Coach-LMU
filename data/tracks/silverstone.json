@@ -1,0 +1,88 @@
+{
+  "track_id": "silverstone",
+  "track_names": [
+    "Silverstone Circuit",
+    "Silverstone",
+    "Silverstone 2025"
+  ],
+  "track_length_m": 5891.0,
+  "cues": [
+    {
+      "cue_id": "t3_village_brake",
+      "anchor_dist_m": 990.0,
+      "trigger_lead_m": 195.0,
+      "category": "braking",
+      "corner_name": "Frenada Derecha",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cien, segunda hacia el vertice derecho.",
+      "hud_text": "Izquierda · Frena cartel 100m · 2ª · Trail braking",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t4_loop_brake",
+      "anchor_dist_m": 1240.0,
+      "trigger_lead_m": 120.0,
+      "category": "braking",
+      "corner_name": "Horquilla Izquierda",
+      "spoken_text": "Freno corto en primera, sal pegado al piano interior izquierdo hacia la recta.",
+      "hud_text": "Derecha->Izq · 1ª · Prioriza salida a recta",
+      "target_gear": 1,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t6_brooklands_brake",
+      "anchor_dist_m": 2020.0,
+      "trigger_lead_m": 200.0,
+      "category": "braking",
+      "corner_name": "Horquilla Fin Recta",
+      "spoken_text": "Apegate a la derecha y frena antes del cartel de cien, segunda con trail braking.",
+      "hud_text": "Derecha · Frena antes 100m · 2ª · Trail braking largo a izq",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t7_luffield_exit",
+      "anchor_dist_m": 2440.0,
+      "trigger_lead_m": 60.0,
+      "category": "exit",
+      "corner_name": "Salida Derecha Larga",
+      "spoken_text": "Manten el coche por el interior derecho y sal pegado a la izquierda.",
+      "hud_text": "Salida izquierda · Prepara recta",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t10_maggotts_entry",
+      "anchor_dist_m": 3740.0,
+      "trigger_lead_m": 160.0,
+      "category": "line",
+      "corner_name": "Enlazadas Rapidas",
+      "spoken_text": "Apegate a la derecha, entra fluido en quinta y baja a tercera antes de la salida.",
+      "hud_text": "Derecha · Toca freno suave en el tercer giro · 3ª",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t15_stowe_brake",
+      "anchor_dist_m": 4910.0,
+      "trigger_lead_m": 215.0,
+      "category": "braking",
+      "corner_name": "Derecha Rapida",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cien, tercera con trail braking.",
+      "hud_text": "Izquierda · Frena cartel 100m · 3ª · Alta velocidad en vertice",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t16_vale_brake",
+      "anchor_dist_m": 5370.0,
+      "trigger_lead_m": 205.0,
+      "category": "braking",
+      "corner_name": "Chicana Final",
+      "spoken_text": "Apegate a la derecha y frena fuerte pasado el cartel de cien antes de la chicana, segunda.",
+      "hud_text": "Derecha · Frena pasado 100m · 2ª · Sal abierto a recta",
+      "target_gear": 2,
+      "target_lateral": "right"
+    }
+  ]
+}

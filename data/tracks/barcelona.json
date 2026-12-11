@@ -1,0 +1,78 @@
+{
+  "track_id": "barcelona",
+  "track_names": [
+    "Circuit de Barcelona-Catalunya",
+    "Barcelona-Catalunya",
+    "Barcelona",
+    "Catalunya"
+  ],
+  "track_length_m": 4657.0,
+  "cues": [
+    {
+      "cue_id": "t1_elf_brake",
+      "anchor_dist_m": 780.0,
+      "trigger_lead_m": 215.0,
+      "category": "braking",
+      "corner_name": "Derecha Fin Recta",
+      "spoken_text": "Apegate a la izquierda y frena fuerte en el cartel de cien, segunda marcha.",
+      "hud_text": "Izquierda · Frena cartel 100m · 2ª · Enlaza rapido a izquierda",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t4_repsol_brake",
+      "anchor_dist_m": 1680.0,
+      "trigger_lead_m": 175.0,
+      "category": "braking",
+      "corner_name": "Derecha Larga",
+      "spoken_text": "Apegate a la izquierda y frena pasado el cartel de cien, tercera con trail braking.",
+      "hud_text": "Izquierda · Frena pasado 100m · 3ª · Trail braking largo",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t5_seat_brake",
+      "anchor_dist_m": 2030.0,
+      "trigger_lead_m": 145.0,
+      "category": "braking",
+      "corner_name": "Izquierda en Bajada",
+      "spoken_text": "Apegate a la derecha y frena en bajada, segunda hacia el piano izquierdo.",
+      "hud_text": "Derecha · Frena en bajada · 2ª · Cuida subviraje",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t7_wurth_brake",
+      "anchor_dist_m": 2540.0,
+      "trigger_lead_m": 160.0,
+      "category": "braking",
+      "corner_name": "Subida Izquierda-Derecha",
+      "spoken_text": "Apegate a la derecha, frena suave en el cartel de cincuenta, tercera en subida.",
+      "hud_text": "Derecha · Frena 50m · 3ª · Sube rapido",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t10_la_caixa_brake",
+      "anchor_dist_m": 3290.0,
+      "trigger_lead_m": 210.0,
+      "category": "braking",
+      "corner_name": "Horquilla Izquierda",
+      "spoken_text": "Apegate a la derecha y frena fuerte en el cartel de cien antes de la horquilla, segunda.",
+      "hud_text": "Derecha · Frena cartel 100m · 2ª · Trail braking al vertice",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t12_banc_sabadell_brake",
+      "anchor_dist_m": 3690.0,
+      "trigger_lead_m": 150.0,
+      "category": "braking",
+      "corner_name": "Derecha Lenta",
+      "spoken_text": "Apegate a la izquierda, frena suave en tercera y pegate al piano derecho.",
+      "hud_text": "Izquierda · Freno suave · 3ª · Prepara curvones finales",
+      "target_gear": 3,
+      "target_lateral": "left"
+    }
+  ]
+}

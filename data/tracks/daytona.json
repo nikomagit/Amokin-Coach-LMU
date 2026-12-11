@@ -1,0 +1,122 @@
+{
+  "track_id": "daytona",
+  "track_names": [
+    "Daytona International Speedway Road Course",
+    "Daytona International Speedway",
+    "Daytona",
+    "Daytona Road Course"
+  ],
+  "track_length_m": 5733.81,
+  "cues": [
+    {
+      "cue_id": "c1_brake",
+      "anchor_dist_m": 276.0,
+      "trigger_lead_m": 225.0,
+      "category": "trail_braking",
+      "corner_name": "Frenada fuerte izquierda inicial",
+      "spoken_text": "Mantente centrado y frena muy fuerte desde la recta hacia la izquierda cerrada, segunda con trail braking largo.",
+      "hud_text": "Centro · Frena muy fuerte · 2ª · Trail braking a izquierda",
+      "target_gear": 2,
+      "target_lateral": "center"
+    },
+    {
+      "cue_id": "c1_exit",
+      "anchor_dist_m": 520.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida curva 1",
+      "spoken_text": "Sal abierto a la derecha preparando la siguiente horquilla.",
+      "hud_text": "Sal a derecha · Prepara siguiente frenada",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c2_brake",
+      "anchor_dist_m": 828.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Horquilla derecha interior",
+      "spoken_text": "Apegate a la izquierda y frena fuerte para horquilla a la derecha, segunda con vertice tardio.",
+      "hud_text": "Izquierda · Frena fuerte · 2ª · Horquilla derecha",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c2_exit",
+      "anchor_dist_m": 1025.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida horquilla derecha",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando recto.",
+      "hud_text": "Sal al piano izquierdo · Gas progresivo",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c3_brake",
+      "anchor_dist_m": 1589.0,
+      "trigger_lead_m": 190.0,
+      "category": "braking",
+      "corner_name": "Horquilla izquierda interior",
+      "spoken_text": "Apegate a la derecha y frena fuerte para horquilla lenta a la izquierda, segunda buscando traccion.",
+      "hud_text": "Derecha · Frena fuerte · 2ª · Horquilla izquierda",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c3_exit",
+      "anchor_dist_m": 1815.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida horquilla izquierda",
+      "spoken_text": "Sal abierto a la derecha y quedate a ese lado para la ultima frenada del tramo interior.",
+      "hud_text": "Sal a derecha · Quedate a la derecha",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c4_brake",
+      "anchor_dist_m": 2046.0,
+      "trigger_lead_m": 150.0,
+      "category": "braking",
+      "corner_name": "Izquierda al peralte",
+      "spoken_text": "Apegate a la derecha y frena para izquierda hacia el peralte, segunda priorizando salida.",
+      "hud_text": "Derecha · Frena medio · 2ª · Salida clave al peralte",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c4_exit",
+      "anchor_dist_m": 2220.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida al peralte",
+      "spoken_text": "Sal abierto a la derecha acelerando a fondo hacia el peralte.",
+      "hud_text": "Sal abierto a derecha · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c5_brake",
+      "anchor_dist_m": 3687.0,
+      "trigger_lead_m": 220.0,
+      "category": "braking",
+      "corner_name": "Chicana rapida del peralte",
+      "spoken_text": "Baja pegado a la derecha antes de la chicana rapida y frena fuerte recto, tercera aprovechando los pianos.",
+      "hud_text": "Derecha · Frena recto muy fuerte · 3ª · Usa pianos",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c5_exit",
+      "anchor_dist_m": 3920.0,
+      "trigger_lead_m": 55.0,
+      "category": "exit",
+      "corner_name": "Salida chicana peralte",
+      "spoken_text": "Sal fluido al centro acelerando a fondo hacia todo el peralte hasta meta.",
+      "hud_text": "Sal fluido · Gas a fondo por el peralte",
+      "target_gear": 5,
+      "target_lateral": "center"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "track_id": "laguna_seca",
+  "track_names": [
+    "WeatherTech Raceway Laguna Seca",
+    "Laguna Seca",
+    "LagunaSeca"
+  ],
+  "track_length_m": 3602.0,
+  "cues": [
+    {
+      "cue_id": "t2_andretti_brake",
+      "anchor_dist_m": 520.0,
+      "trigger_lead_m": 205.0,
+      "category": "braking",
+      "corner_name": "Horquilla Doble Vertice",
+      "spoken_text": "Apegate a la derecha y frena fuerte en el cartel de tres, segunda para doble vertice.",
+      "hud_text": "Derecha · Frena cartel 3 · 2ª · Trail braking al primer vertice",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t3_brake",
+      "anchor_dist_m": 920.0,
+      "trigger_lead_m": 145.0,
+      "category": "braking",
+      "corner_name": "Derecha Corta",
+      "spoken_text": "Apegate a la izquierda y frena corto antes del piano, tercera.",
+      "hud_text": "Izquierda · Frena cartel 2 · 3ª · Sal abierto",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t4_brake",
+      "anchor_dist_m": 1245.0,
+      "trigger_lead_m": 150.0,
+      "category": "braking",
+      "corner_name": "Derecha Media",
+      "spoken_text": "Apegate a la izquierda, toque firme de freno y tercera por el piano derecho.",
+      "hud_text": "Izquierda · Freno corto · 3ª · Prepara recta",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t5_brake",
+      "anchor_dist_m": 1690.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Izquierda Subida",
+      "spoken_text": "Apegate a la derecha y frena antes del cartel de dos, tercera en subida.",
+      "hud_text": "Derecha · Frena antes del 2 · 3ª · Usa piano exterior",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t6_brake",
+      "anchor_dist_m": 2090.0,
+      "trigger_lead_m": 155.0,
+      "category": "braking",
+      "corner_name": "Izquierda Peraltada",
+      "spoken_text": "Apegate a la derecha, toque suave de freno al cartel dos, tercera hacia el peralte.",
+      "hud_text": "Derecha · Toque suave · 3ª · Sube rapido",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t8_corkscrew_brake",
+      "anchor_dist_m": 2580.0,
+      "trigger_lead_m": 190.0,
+      "category": "braking",
+      "corner_name": "Chicana en Bajada",
+      "spoken_text": "Apegate a la derecha, frena recto en subida antes de la cresta, segunda.",
+      "hud_text": "Derecha · Frena recto en subida · 2ª · Apunta al arbol",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t11_last_hairpin_brake",
+      "anchor_dist_m": 3290.0,
+      "trigger_lead_m": 175.0,
+      "category": "braking",
+      "corner_name": "Horquilla Final",
+      "spoken_text": "Apegate a la derecha y frena firme en el cartel de tres antes de la horquilla, primera.",
+      "hud_text": "Derecha · Frena cartel 3 · 1ª/2ª · Sal a fondo a meta",
+      "target_gear": 1,
+      "target_lateral": "right"
+    }
+  ]
+}

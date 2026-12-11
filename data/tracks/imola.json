@@ -1,0 +1,99 @@
+{
+  "track_id": "imola",
+  "track_names": [
+    "Autodromo Enzo e Dino Ferrari",
+    "Imola",
+    "Imola WEC"
+  ],
+  "track_length_m": 4909.0,
+  "cues": [
+    {
+      "cue_id": "t2_tamburello_brake",
+      "anchor_dist_m": 780.0,
+      "trigger_lead_m": 205.0,
+      "category": "braking",
+      "corner_name": "Chicana 1",
+      "spoken_text": "Apegate a la derecha y frena en el cartel de cien antes de la chicana, segunda.",
+      "hud_text": "Derecha · Frena cartel 100m · 2ª · Trail braking a izquierda",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t5_villeneuve_brake",
+      "anchor_dist_m": 1350.0,
+      "trigger_lead_m": 190.0,
+      "category": "braking",
+      "corner_name": "Chicana 2",
+      "spoken_text": "Apegate a la izquierda y frena pasado el cartel de cien antes de la chicana, tercera.",
+      "hud_text": "Izquierda · Frena pasado 100m · 3ª · Enlaza rapido a derecha",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t7_tosa_brake",
+      "anchor_dist_m": 1760.0,
+      "trigger_lead_m": 175.0,
+      "category": "braking",
+      "corner_name": "Horquilla Izquierda",
+      "spoken_text": "Apegate a la derecha y frena en el cartel de cien antes de la horquilla, segunda.",
+      "hud_text": "Derecha · Frena cartel 100m · 2ª · Trail braking profundo",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t9_piratella_brake",
+      "anchor_dist_m": 2430.0,
+      "trigger_lead_m": 170.0,
+      "category": "braking",
+      "corner_name": "Curva Rapida Izquierda",
+      "spoken_text": "Apegate a la derecha y frena suave en el cartel de cincuenta, tercera al vertice.",
+      "hud_text": "Derecha · Freno corto 50m · 3ª · Deja correr el auto",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t11_acque_minerali_brake",
+      "anchor_dist_m": 2920.0,
+      "trigger_lead_m": 180.0,
+      "category": "braking",
+      "corner_name": "Bajada a Derecha",
+      "spoken_text": "Frena recto en bajada antes del cambio de asfalto, segunda con trail braking.",
+      "hud_text": "Izquierda · Frena recto en bajada · 2ª · Trail braking largo",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t14_alta_brake",
+      "anchor_dist_m": 3480.0,
+      "trigger_lead_m": 185.0,
+      "category": "braking",
+      "corner_name": "Chicana Subida",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cien antes de la chicana, segunda.",
+      "hud_text": "Izquierda · Frena cartel 100m · 2ª · Evita pianos altos",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t17_rivazza1_brake",
+      "anchor_dist_m": 4090.0,
+      "trigger_lead_m": 205.0,
+      "category": "braking",
+      "corner_name": "Doble Izquierda Final",
+      "spoken_text": "Apegate a la derecha y frena fuerte en bajada en el cartel de cien, segunda.",
+      "hud_text": "Derecha · Frena en bajada 100m · 2ª · Trail braking",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t18_rivazza2_exit",
+      "anchor_dist_m": 4420.0,
+      "trigger_lead_m": 55.0,
+      "category": "exit",
+      "corner_name": "Salida Ultima Curva",
+      "spoken_text": "Sal pegado al piano derecho acelerando a fondo hacia la recta.",
+      "hud_text": "Sal pegado al piano derecho · Gas a fondo",
+      "target_gear": 3,
+      "target_lateral": "right"
+    }
+  ]
+}

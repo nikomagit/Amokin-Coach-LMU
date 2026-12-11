@@ -1,0 +1,88 @@
+{
+  "track_id": "sebring",
+  "track_names": [
+    "Sebring International Raceway",
+    "Sebring",
+    "Sebring WEC"
+  ],
+  "track_length_m": 6019.0,
+  "cues": [
+    {
+      "cue_id": "t1_brake",
+      "anchor_dist_m": 395.0,
+      "trigger_lead_m": 180.0,
+      "category": "braking",
+      "corner_name": "Izquierda Bacheada",
+      "spoken_text": "Apegate a la derecha y frena suave en el cartel de cien sobre los baches, tercera.",
+      "hud_text": "Derecha · Frena cartel 100m · 3ª · Trail braking suave",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t3_brake",
+      "anchor_dist_m": 960.0,
+      "trigger_lead_m": 175.0,
+      "category": "braking",
+      "corner_name": "Enlazada Lenta",
+      "spoken_text": "Apegate a la derecha y frena en el cartel de cien antes de la curva, segunda.",
+      "hud_text": "Derecha · Frena cartel 100m · 2ª · Prepara salida a derecha",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t7_hairpin_brake",
+      "anchor_dist_m": 2085.0,
+      "trigger_lead_m": 215.0,
+      "category": "braking",
+      "corner_name": "Horquilla Cerrada",
+      "spoken_text": "Apegate a la izquierda y frena fuerte antes del cartel de trescientos pies, primera.",
+      "hud_text": "Izquierda · Frena cartel 300ft · 1ª · Trail braking al vertice",
+      "target_gear": 1,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t10_cunningham_brake",
+      "anchor_dist_m": 2840.0,
+      "trigger_lead_m": 180.0,
+      "category": "braking",
+      "corner_name": "Izquierda Media",
+      "spoken_text": "Apegate a la derecha y frena en el cartel de doscientos pies, segunda marcha.",
+      "hud_text": "Derecha · Frena 200ft · 2ª · Vertice tardio a izquierda",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t13_tower_brake",
+      "anchor_dist_m": 3430.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Derecha a Recta",
+      "spoken_text": "Apegate a la izquierda y frena en doscientos pies, segunda hacia la recta larga.",
+      "hud_text": "Izquierda · Frena 200ft · 2ª · Prioriza salida a recta",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t15_bishop_brake",
+      "anchor_dist_m": 4420.0,
+      "trigger_lead_m": 195.0,
+      "category": "braking",
+      "corner_name": "Frenada Cemento",
+      "spoken_text": "Apegate a la izquierda y frena firme antes del cambio a cemento, segunda.",
+      "hud_text": "Izquierda · Frena antes del cemento · 2ª · Trail braking",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t17_sunset_brake",
+      "anchor_dist_m": 5180.0,
+      "trigger_lead_m": 220.0,
+      "category": "braking",
+      "corner_name": "Ultima Curva Bacheada",
+      "spoken_text": "Apegate a la izquierda y frena en trescientos pies sobre los baches, tercera.",
+      "hud_text": "Izquierda · Frena 300ft · 3ª · Trail braking sin bloquear",
+      "target_gear": 3,
+      "target_lateral": "left"
+    }
+  ]
+}

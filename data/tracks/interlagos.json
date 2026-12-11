@@ -1,0 +1,77 @@
+{
+  "track_id": "interlagos",
+  "track_names": [
+    "Autodromo Jose Carlos Pace",
+    "Interlagos",
+    "Sao Paulo"
+  ],
+  "track_length_m": 4309.0,
+  "cues": [
+    {
+      "cue_id": "t1_s_do_senna_brake",
+      "anchor_dist_m": 455.0,
+      "trigger_lead_m": 205.0,
+      "category": "braking",
+      "corner_name": "Eses de Entrada",
+      "spoken_text": "Apegate a la derecha y frena en el cartel de cien en bajada, segunda con trail braking.",
+      "hud_text": "Derecha · Frena cartel 100m · 2ª · Trail braking al piano izq",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t4_descida_lago_brake",
+      "anchor_dist_m": 1410.0,
+      "trigger_lead_m": 205.0,
+      "category": "braking",
+      "corner_name": "Bajada Fin Recta",
+      "spoken_text": "Apegate a la derecha y frena antes del cartel de cien, segunda con trail braking.",
+      "hud_text": "Derecha · Frena antes 100m · 2ª/3ª · Trail braking",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t6_ferradura_brake",
+      "anchor_dist_m": 2130.0,
+      "trigger_lead_m": 150.0,
+      "category": "braking",
+      "corner_name": "Doble Derecha",
+      "spoken_text": "Apegate a la izquierda, toque suave de freno, cuarta hacia el doble vertice.",
+      "hud_text": "Izquierda · Freno corto · 4ª · Manten linea media",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t8_laranjinha_brake",
+      "anchor_dist_m": 2445.0,
+      "trigger_lead_m": 155.0,
+      "category": "braking",
+      "corner_name": "Horquilla Bajada",
+      "spoken_text": "Apegate a la izquierda, frena firme en segunda y pegate al piano derecho.",
+      "hud_text": "Izquierda · Frena firme · 2ª · Prepara giro a izquierda",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t10_bico_de_pato_brake",
+      "anchor_dist_m": 2860.0,
+      "trigger_lead_m": 155.0,
+      "category": "braking",
+      "corner_name": "Horquilla Lenta",
+      "spoken_text": "Apegate a la izquierda y frena fuerte antes de la horquilla, primera marcha.",
+      "hud_text": "Izquierda · Frena para horquilla · 1ª/2ª · Vertice tardio",
+      "target_gear": 1,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t12_juncao_brake",
+      "anchor_dist_m": 3240.0,
+      "trigger_lead_m": 180.0,
+      "category": "braking",
+      "corner_name": "Ultima Lenta",
+      "spoken_text": "Apegate a la derecha, frena en bajada antes del cartel de cincuenta, segunda y sal a fondo.",
+      "hud_text": "Derecha · Frena 50m · 2ª · Maxima aceleracion en subida",
+      "target_gear": 2,
+      "target_lateral": "right"
+    }
+  ]
+}

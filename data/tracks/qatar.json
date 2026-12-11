@@ -1,0 +1,77 @@
+{
+  "track_id": "qatar",
+  "track_names": [
+    "Lusail International Circuit",
+    "Qatar",
+    "Lusail"
+  ],
+  "track_length_m": 5419.0,
+  "cues": [
+    {
+      "cue_id": "t1_brake",
+      "anchor_dist_m": 820.0,
+      "trigger_lead_m": 220.0,
+      "category": "braking",
+      "corner_name": "Derecha Fin Recta",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cien, segunda con trail braking.",
+      "hud_text": "Izquierda · Frena cartel 100m · 2ª · Sal abierto",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t4_brake",
+      "anchor_dist_m": 1580.0,
+      "trigger_lead_m": 175.0,
+      "category": "braking",
+      "corner_name": "Derecha Media",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cincuenta, tercera.",
+      "hud_text": "Izquierda · Frena 50m · 3ª · Controla salida",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t6_hairpin_brake",
+      "anchor_dist_m": 2120.0,
+      "trigger_lead_m": 185.0,
+      "category": "braking",
+      "corner_name": "Horquilla Izquierda",
+      "spoken_text": "Apegate a la derecha y frena fuerte en el cartel de cien antes de la horquilla, segunda.",
+      "hud_text": "Derecha · Frena cartel 100m · 2ª · Trail braking largo",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t10_brake",
+      "anchor_dist_m": 3240.0,
+      "trigger_lead_m": 175.0,
+      "category": "braking",
+      "corner_name": "Izquierda Cerrada",
+      "spoken_text": "Apegate a la derecha y frena en el cartel de cien, segunda con vertice tardio.",
+      "hud_text": "Derecha · Frena cartel 100m · 2ª · Vertice tardio",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t12_triple_right",
+      "anchor_dist_m": 3910.0,
+      "trigger_lead_m": 160.0,
+      "category": "line",
+      "corner_name": "Triple Derecha",
+      "spoken_text": "Apegate a la izquierda y traza un arco continuo por el interior derecho.",
+      "hud_text": "Izquierda -> Interior derecho continuo · Manten carga",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t16_last_corner_brake",
+      "anchor_dist_m": 4760.0,
+      "trigger_lead_m": 195.0,
+      "category": "braking",
+      "corner_name": "Ultima Curva",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cien hacia la recta.",
+      "hud_text": "Izquierda · Frena cartel 100m · 2ª · Maxima salida a meta",
+      "target_gear": 2,
+      "target_lateral": "left"
+    }
+  ]
+}

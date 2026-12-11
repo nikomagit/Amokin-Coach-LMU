@@ -1,0 +1,221 @@
+{
+  "track_id": "lemans",
+  "track_names": [
+    "Circuit de la Sarthe",
+    "Le Mans",
+    "24 Hours of Le Mans",
+    "LeMans"
+  ],
+  "track_length_m": 13623.97,
+  "cues": [
+    {
+      "cue_id": "c1_brake",
+      "anchor_dist_m": 729.0,
+      "trigger_lead_m": 190.0,
+      "category": "braking",
+      "corner_name": "Chicana inicial",
+      "spoken_text": "Apegate a la derecha y frena fuerte subiendo para chicana izquierda-derecha, segunda marcha.",
+      "hud_text": "Derecha · Frena fuerte · 2ª · Chicana izquierda-derecha",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c1_exit",
+      "anchor_dist_m": 930.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida chicana inicial",
+      "spoken_text": "Sal pegado al piano izquierdo bajando hacia las enlazadas.",
+      "hud_text": "Sal al piano izquierdo · Hacia enlazadas",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c2_brake",
+      "anchor_dist_m": 1360.0,
+      "trigger_lead_m": 170.0,
+      "category": "braking",
+      "corner_name": "Enlazadas rapidas",
+      "spoken_text": "Apegate a la derecha, frena medio para izquierda-derecha rapida, cuarta manteniendo ritmo.",
+      "hud_text": "Derecha · Frena medio · 4ª · Enlazadas rapidas",
+      "target_gear": 4,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c3_brake",
+      "anchor_dist_m": 1834.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Curva derecha hacia recta",
+      "spoken_text": "Apegate a la izquierda y frena breve para derecha clave a la recta larga, cuarta priorizando salida.",
+      "hud_text": "Izquierda · Frena breve · 4ª · Salida clave a recta",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c3_exit",
+      "anchor_dist_m": 1995.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida a recta larga",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo hacia la recta larga.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo",
+      "target_gear": 5,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c4_brake",
+      "anchor_dist_m": 3906.0,
+      "trigger_lead_m": 240.0,
+      "category": "braking",
+      "corner_name": "Primera chicana recta",
+      "spoken_text": "Apegate a la izquierda y frena muy fuerte desde maxima velocidad para la chicana, segunda con trail braking.",
+      "hud_text": "Izquierda · Frenada muy fuerte · 2ª · Primera chicana",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c4_exit",
+      "anchor_dist_m": 4200.0,
+      "trigger_lead_m": 55.0,
+      "category": "exit",
+      "corner_name": "Salida primera chicana",
+      "spoken_text": "Sal pegado al piano derecho acelerando a fondo hacia la siguiente recta.",
+      "hud_text": "Sal al piano derecho · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c5_brake",
+      "anchor_dist_m": 5875.0,
+      "trigger_lead_m": 235.0,
+      "category": "braking",
+      "corner_name": "Segunda chicana recta",
+      "spoken_text": "Apegate a la derecha y frena muy fuerte para segunda chicana izquierda-derecha, tercera con trail braking.",
+      "hud_text": "Derecha · Frenada muy fuerte · 3ª · Segunda chicana",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c5_exit",
+      "anchor_dist_m": 6140.0,
+      "trigger_lead_m": 55.0,
+      "category": "exit",
+      "corner_name": "Salida segunda chicana",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c6_brake",
+      "anchor_dist_m": 7576.0,
+      "trigger_lead_m": 230.0,
+      "category": "braking",
+      "corner_name": "Horquilla derecha cerrada",
+      "spoken_text": "Apegate a la derecha junto al muro y frena muy fuerte para curva derecha lenta, primera marcha.",
+      "hud_text": "Derecha · Frena muy fuerte · 1ª · Curva cerrada derecha",
+      "target_gear": 1,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c6_exit",
+      "anchor_dist_m": 7810.0,
+      "trigger_lead_m": 55.0,
+      "category": "exit",
+      "corner_name": "Salida horquilla derecha",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando progresivo hacia el tramo rapido.",
+      "hud_text": "Sal al piano izquierdo · Gas progresivo",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c7_brake",
+      "anchor_dist_m": 9683.0,
+      "trigger_lead_m": 225.0,
+      "category": "braking",
+      "corner_name": "Izquierda rapida con peralte",
+      "spoken_text": "Apegate a la derecha y frena fuerte en linea recta para izquierda peraltada, tercera con trail braking.",
+      "hud_text": "Derecha · Frena recto · 3ª · Izquierda peraltada",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c8_brake",
+      "anchor_dist_m": 10070.0,
+      "trigger_lead_m": 145.0,
+      "category": "braking",
+      "corner_name": "Curva cerrada a derecha",
+      "spoken_text": "Apegate a la izquierda y frena fuerte para derecha de noventa grados, primera con salida limpia.",
+      "hud_text": "Izquierda · Frena fuerte · 1ª · Derecha cerrada",
+      "target_gear": 1,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c8_exit",
+      "anchor_dist_m": 10225.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida derecha lenta",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo hacia las enlazadas rapidas.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c9_brake",
+      "anchor_dist_m": 11391.0,
+      "trigger_lead_m": 215.0,
+      "category": "trail_braking",
+      "corner_name": "Enlazadas rapidas 1",
+      "spoken_text": "Apegate a la izquierda y frena suave entrando a las curvas rapidas enlazadas, quinta manteniendo carga.",
+      "hud_text": "Izquierda · Freno suave · 5ª · Curvas rapidas enlazadas",
+      "target_gear": 5,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c10_brake",
+      "anchor_dist_m": 11912.0,
+      "trigger_lead_m": 180.0,
+      "category": "trail_braking",
+      "corner_name": "Izquierda rapida enlazadas",
+      "spoken_text": "Apegate a la derecha, toque leve de freno para izquierda rapida, quinta sin perder velocidad.",
+      "hud_text": "Derecha · Toque leve de freno · 5ª · Mantener velocidad",
+      "target_gear": 5,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c11_brake",
+      "anchor_dist_m": 12332.0,
+      "trigger_lead_m": 150.0,
+      "category": "trail_braking",
+      "corner_name": "Salida enlazadas rapidas",
+      "spoken_text": "Apegate a la derecha y suelta suave el freno hacia el ultimo cambio de direccion, cuarta.",
+      "hud_text": "Derecha · Suelta suave · 4ª · Salida de enlazadas",
+      "target_gear": 4,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c12_brake",
+      "anchor_dist_m": 13136.0,
+      "trigger_lead_m": 210.0,
+      "category": "braking",
+      "corner_name": "Doble chicana final",
+      "spoken_text": "Apegate a la derecha y frena fuerte antes de la doble chicana final, primera marcha con trail braking.",
+      "hud_text": "Derecha · Frena fuerte · 1ª · Doble chicana final",
+      "target_gear": 1,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c12_exit",
+      "anchor_dist_m": 13470.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida chicana final",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo hacia recta de meta.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo",
+      "target_gear": 3,
+      "target_lateral": "left"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "track_id": "cota",
+  "track_names": [
+    "Circuit of the Americas",
+    "COTA",
+    "CotAWEC"
+  ],
+  "track_length_m": 5513.0,
+  "cues": [
+    {
+      "cue_id": "t1_brake",
+      "anchor_dist_m": 470.0,
+      "trigger_lead_m": 195.0,
+      "category": "braking",
+      "corner_name": "Subida Izquierda",
+      "spoken_text": "Apegate a la derecha y frena fuerte en subida pasado el cartel de cien, primera.",
+      "hud_text": "Derecha · Frena pasado 100m · 1ª · Vertice ciego a izquierda",
+      "target_gear": 1,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t3_esses_entry",
+      "anchor_dist_m": 1080.0,
+      "trigger_lead_m": 140.0,
+      "category": "line",
+      "corner_name": "Enlazadas Rapidas",
+      "spoken_text": "Enlaza suave sin pasarte en los pianos para mantener ritmo en la bajada.",
+      "hud_text": "Ritmo fluido entre enlazadas · Cuida la ultima salida",
+      "target_gear": 4,
+      "target_lateral": "center"
+    },
+    {
+      "cue_id": "t11_hairpin_brake",
+      "anchor_dist_m": 2580.0,
+      "trigger_lead_m": 185.0,
+      "category": "braking",
+      "corner_name": "Horquilla a Recta",
+      "spoken_text": "Apegate a la derecha y frena fuerte antes del cartel de cien antes de la horquilla, primera.",
+      "hud_text": "Derecha · Frena antes 100m · 1ª · Prioriza recta trasera",
+      "target_gear": 1,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t12_back_straight_brake",
+      "anchor_dist_m": 3760.0,
+      "trigger_lead_m": 230.0,
+      "category": "braking",
+      "corner_name": "Fin Recta Larga",
+      "spoken_text": "Apegate a la derecha y frena fuerte en el cartel de ciento cincuenta, primera.",
+      "hud_text": "Derecha · Frena cartel 150m · 1ª · Trail braking",
+      "target_gear": 1,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t15_stadium_brake",
+      "anchor_dist_m": 4240.0,
+      "trigger_lead_m": 160.0,
+      "category": "braking",
+      "corner_name": "Horquilla Lenta",
+      "spoken_text": "Apegate a la derecha y frena suave con trail braking, segunda hacia el vertice tardio.",
+      "hud_text": "Derecha · Trail braking largo · 2ª · Prepara triple derecha",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t19_brake",
+      "anchor_dist_m": 4910.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Izquierda Rapida",
+      "spoken_text": "Apegate a la derecha y frena en el cartel de cincuenta, tercera cuidando los limites.",
+      "hud_text": "Derecha · Frena 50m · 3ª · Cuidado limites de pista",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t20_last_corner_brake",
+      "anchor_dist_m": 5190.0,
+      "trigger_lead_m": 155.0,
+      "category": "braking",
+      "corner_name": "Ultima Izquierda",
+      "spoken_text": "Apegate a la derecha, frena en el cartel de cincuenta, segunda y sal abierto a la recta.",
+      "hud_text": "Derecha · Frena 50m · 2ª · Sal abierto a meta",
+      "target_gear": 2,
+      "target_lateral": "right"
+    }
+  ]
+}

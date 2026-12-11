@@ -1,0 +1,88 @@
+{
+  "track_id": "fuji",
+  "track_names": [
+    "Fuji Speedway",
+    "Fuji",
+    "Fuji WEC"
+  ],
+  "track_length_m": 4563.0,
+  "cues": [
+    {
+      "cue_id": "t1_first_corner_brake",
+      "anchor_dist_m": 825.0,
+      "trigger_lead_m": 225.0,
+      "category": "braking",
+      "corner_name": "Horquilla Fin Recta",
+      "spoken_text": "Apegate a la izquierda y frena fuerte en el cartel de ciento cincuenta, primera.",
+      "hud_text": "Izquierda · Frena cartel 150m · 1ª · Trail braking al vertice",
+      "target_gear": 1,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t3_coca_cola_brake",
+      "anchor_dist_m": 1410.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Izquierda Rapida",
+      "spoken_text": "Apegate a la derecha y frena suave pasado el cartel de cien, tercera.",
+      "hud_text": "Derecha · Freno corto pasado 100m · 3ª · Alta velocidad",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t4_100r_exit",
+      "anchor_dist_m": 1910.0,
+      "trigger_lead_m": 70.0,
+      "category": "line",
+      "corner_name": "Salida Curva Larga",
+      "spoken_text": "Sal pegado a la derecha preparando la horquilla siguiente.",
+      "hud_text": "Cruza a la derecha preparando horquilla",
+      "target_gear": 4,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t6_hairpin_brake",
+      "anchor_dist_m": 2120.0,
+      "trigger_lead_m": 180.0,
+      "category": "braking",
+      "corner_name": "Horquilla Media",
+      "spoken_text": "Apegate a la derecha y frena fuerte antes del cartel de cien, primera marcha.",
+      "hud_text": "Derecha · Frena antes 100m · 1ª · Trail braking al vertice",
+      "target_gear": 1,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t10_dunlop_brake",
+      "anchor_dist_m": 3070.0,
+      "trigger_lead_m": 200.0,
+      "category": "braking",
+      "corner_name": "Chicana",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cien antes de la chicana, segunda.",
+      "hud_text": "Izquierda · Frena cartel 100m · 2ª · Trail braking a derecha",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t13_netz_brake",
+      "anchor_dist_m": 3590.0,
+      "trigger_lead_m": 150.0,
+      "category": "braking",
+      "corner_name": "Derecha Ciega",
+      "spoken_text": "Apegate a la izquierda, frena suave en subida, segunda hacia el piano derecho.",
+      "hud_text": "Izquierda · Frena en subida · 2ª · Vertice tardio",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t16_panasonic_brake",
+      "anchor_dist_m": 3950.0,
+      "trigger_lead_m": 155.0,
+      "category": "braking",
+      "corner_name": "Ultima Curva",
+      "spoken_text": "Apegate a la izquierda, frena suave en el cartel de cincuenta, segunda y sal a la recta.",
+      "hud_text": "Izquierda · Frena 50m · 2ª · Prioriza aceleracion a meta",
+      "target_gear": 2,
+      "target_lateral": "left"
+    }
+  ]
+}

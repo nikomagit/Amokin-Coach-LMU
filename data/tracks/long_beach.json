@@ -1,0 +1,66 @@
+{
+  "track_id": "long_beach",
+  "track_names": [
+    "Long Beach Street Circuit",
+    "Long Beach",
+    "LongBeach"
+  ],
+  "track_length_m": 3167.0,
+  "cues": [
+    {
+      "cue_id": "t1_shoreline_brake",
+      "anchor_dist_m": 620.0,
+      "trigger_lead_m": 205.0,
+      "category": "braking",
+      "corner_name": "Izquierda 90 Fin Recta",
+      "spoken_text": "Apegate a la derecha cerca del muro y frena antes del cartel de doscientos, primera.",
+      "hud_text": "Derecha · Frena antes 200 · 1ª · Vertice izquierdo limpio",
+      "target_gear": 1,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t5_turn5_brake",
+      "anchor_dist_m": 1350.0,
+      "trigger_lead_m": 150.0,
+      "category": "braking",
+      "corner_name": "Derecha 90",
+      "spoken_text": "Apegate a la izquierda y frena antes del cartel de cien, segunda.",
+      "hud_text": "Izquierda · Frena antes 100 · 2ª · Cuidado muro exterior",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t6_pine_brake",
+      "anchor_dist_m": 1650.0,
+      "trigger_lead_m": 150.0,
+      "category": "braking",
+      "corner_name": "Izquierda 90",
+      "spoken_text": "Apegate a la derecha y frena en el cartel de cien, segunda saliendo hacia la izquierda.",
+      "hud_text": "Derecha · Frena cartel 100 · 2ª · Sal limpio a recta",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t9_seaside_brake",
+      "anchor_dist_m": 2440.0,
+      "trigger_lead_m": 195.0,
+      "category": "braking",
+      "corner_name": "Derecha Fin Recta",
+      "spoken_text": "Apegate a la izquierda y frena fuerte pasado el cartel de doscientos, segunda.",
+      "hud_text": "Izquierda · Frena pasado 200 · 2ª · Prepara horquilla",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t11_hairpin_brake",
+      "anchor_dist_m": 2840.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Horquilla Final",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de cien, primera bien cerrada a la derecha.",
+      "hud_text": "Izquierda · Frena 100 · 1ª · Traccion limpia a meta",
+      "target_gear": 1,
+      "target_lateral": "left"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "track_id": "monza",
+  "track_names": [
+    "Autodromo Nazionale Monza",
+    "Monza",
+    "Monza Circuit"
+  ],
+  "track_length_m": 5780.64,
+  "cues": [
+    {
+      "cue_id": "t1_rettifilo_brake",
+      "anchor_dist_m": 766.0,
+      "trigger_lead_m": 245.0,
+      "category": "braking",
+      "corner_name": "Variante del Rettifilo (T1-T2)",
+      "spoken_text": "Apegate a la izquierda y frena fuerte en el cartel de 150 antes de la chicana, primera marcha.",
+      "hud_text": "Frena cartel 150m izq · 1ª marcha · Trail braking al vertice",
+      "target_gear": 1,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t2_rettifilo_exit",
+      "anchor_dist_m": 1030.0,
+      "trigger_lead_m": 55.0,
+      "category": "exit",
+      "corner_name": "Salida Chicana 1",
+      "spoken_text": "Sal pegado al piano izquierdo y abrite hacia la curva rapida a la derecha.",
+      "hud_text": "Sal por piano izquierdo · Abre a curva rapida derecha",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t4_roggia_brake",
+      "anchor_dist_m": 1986.0,
+      "trigger_lead_m": 220.0,
+      "category": "braking",
+      "corner_name": "Variante della Roggia (T4-T5)",
+      "spoken_text": "Apegate a la derecha y frena fuerte pasado el cartel de 150 antes de la chicana, segunda.",
+      "hud_text": "Derecha · Frena pasado cartel 150m · 2ª marcha · Trail braking",
+      "target_gear": 2,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t5_roggia_exit",
+      "anchor_dist_m": 2225.0,
+      "trigger_lead_m": 55.0,
+      "category": "exit",
+      "corner_name": "Salida Chicana 2",
+      "spoken_text": "Sal pegado a la derecha y cruza rapido a la izquierda.",
+      "hud_text": "Sal por la derecha y apegate a la izquierda",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t6_lesmo1_brake",
+      "anchor_dist_m": 2440.0,
+      "trigger_lead_m": 165.0,
+      "category": "braking",
+      "corner_name": "Curva di Lesmo 1 (T6)",
+      "spoken_text": "Apegate a la izquierda y frena suave en el cartel de 50, tercera con trail braking al vertice.",
+      "hud_text": "Izquierda · Frena cartel 50m · 3ª · Trail braking al vertice",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t6_lesmo1_exit",
+      "anchor_dist_m": 2610.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida Derecha 1",
+      "spoken_text": "Sal pegado al piano izquierdo y mantente a la izquierda.",
+      "hud_text": "Sal al piano izquierdo · Mantente a la izquierda",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t7_lesmo2_brake",
+      "anchor_dist_m": 2790.0,
+      "trigger_lead_m": 125.0,
+      "category": "braking",
+      "corner_name": "Curva di Lesmo 2 (T7)",
+      "spoken_text": "Frenada corta antes del puente en el cartel de 50, tercera, suelta suave al vertice.",
+      "hud_text": "Frena cartel 50m · 3ª marcha · Suelta suave al vertice",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t7_lesmo2_exit",
+      "anchor_dist_m": 2955.0,
+      "trigger_lead_m": 55.0,
+      "category": "exit",
+      "corner_name": "Salida Derecha 2",
+      "spoken_text": "Sal pegado al piano izquierdo y luego apegate a la derecha.",
+      "hud_text": "Sal por piano izquierdo -> cruza a la derecha",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t8_ascari_brake",
+      "anchor_dist_m": 3802.0,
+      "trigger_lead_m": 225.0,
+      "category": "braking",
+      "corner_name": "Variante Ascari (T8-T10)",
+      "spoken_text": "Apegate a la derecha y frena en el cartel de 100 antes de la chicana, tercera con trail braking.",
+      "hud_text": "Derecha · Frena cartel 100m · 3ª · Trail braking a izquierda",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t10_ascari_exit",
+      "anchor_dist_m": 4185.0,
+      "trigger_lead_m": 60.0,
+      "category": "exit",
+      "corner_name": "Salida Chicana 3",
+      "spoken_text": "Sal pegado al piano izquierdo y quedate a la izquierda.",
+      "hud_text": "Sal al piano izquierdo · Quedate a la izquierda",
+      "target_gear": 5,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t11_parabolica_brake",
+      "anchor_dist_m": 5008.0,
+      "trigger_lead_m": 220.0,
+      "category": "braking",
+      "corner_name": "Curva Alboreto / Parabolica (T11)",
+      "spoken_text": "Apegate a la izquierda y frena en el cartel de 100, tercera con trail braking largo.",
+      "hud_text": "Izquierda · Frena cartel 100m · 3ª · Trail braking largo",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t11_parabolica_exit",
+      "anchor_dist_m": 5340.0,
+      "trigger_lead_m": 55.0,
+      "category": "exit",
+      "corner_name": "Salida Ultima Curva",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo hacia la recta.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "left"
+    }
+  ]
+}

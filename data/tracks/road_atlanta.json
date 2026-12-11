@@ -1,0 +1,66 @@
+{
+  "track_id": "road_atlanta",
+  "track_names": [
+    "Michelin Raceway Road Atlanta",
+    "Road Atlanta",
+    "RoadAtlanta"
+  ],
+  "track_length_m": 4088.0,
+  "cues": [
+    {
+      "cue_id": "t1_brake",
+      "anchor_dist_m": 430.0,
+      "trigger_lead_m": 180.0,
+      "category": "braking",
+      "corner_name": "Derecha en Subida",
+      "spoken_text": "Apegate a la izquierda y frena suave pasado el cartel de cien, cuarta en subida.",
+      "hud_text": "Izquierda · Frena pasado 100 · 4ª · Manten carga en subida",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t5_esses_exit_brake",
+      "anchor_dist_m": 1370.0,
+      "trigger_lead_m": 150.0,
+      "category": "braking",
+      "corner_name": "Izquierda en Subida",
+      "spoken_text": "Apegate a la derecha y frena corto antes del piano izquierdo, tercera.",
+      "hud_text": "Derecha · Freno corto · 3ª · Usa piano exterior derecho",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "t6_brake",
+      "anchor_dist_m": 1680.0,
+      "trigger_lead_m": 155.0,
+      "category": "braking",
+      "corner_name": "Derecha Media",
+      "spoken_text": "Apegate a la izquierda y frena firme antes del cambio de asfalto, tercera.",
+      "hud_text": "Izquierda · Frena firme · 3ª · Prepara giro lento",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t7_brake",
+      "anchor_dist_m": 2030.0,
+      "trigger_lead_m": 160.0,
+      "category": "braking",
+      "corner_name": "Derecha a Recta",
+      "spoken_text": "Apegate a la izquierda y frena firme para la curva lenta a derecha, segunda.",
+      "hud_text": "Izquierda · Frena firme · 2ª · Prioriza recta trasera",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "t10a_chicane_brake",
+      "anchor_dist_m": 3240.0,
+      "trigger_lead_m": 225.0,
+      "category": "braking",
+      "corner_name": "Chicana Final",
+      "spoken_text": "Apegate a la derecha en bajada y frena fuerte antes del cartel de doscientos antes de la chicana, segunda.",
+      "hud_text": "Derecha · Frena en bajada · 2ª · Trail braking a izquierda",
+      "target_gear": 2,
+      "target_lateral": "right"
+    }
+  ]
+}

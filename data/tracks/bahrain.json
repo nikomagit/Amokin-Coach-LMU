@@ -1,0 +1,143 @@
+{
+  "track_id": "bahrain",
+  "track_names": [
+    "Bahrain International Circuit",
+    "Bahrain",
+    "Sakhir"
+  ],
+  "track_length_m": 5386.8,
+  "cues": [
+    {
+      "cue_id": "c1_brake",
+      "anchor_dist_m": 582.0,
+      "trigger_lead_m": 210.0,
+      "category": "braking",
+      "corner_name": "Horquilla derecha inicial",
+      "spoken_text": "Apegate a la izquierda y frena muy fuerte hacia la derecha cerrada, primera marcha con trail braking.",
+      "hud_text": "Izquierda · Frena muy fuerte · 1ª · Trail braking a derecha",
+      "target_gear": 1,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c1_exit",
+      "anchor_dist_m": 795.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida curva 1",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando progresivo.",
+      "hud_text": "Sal al piano izquierdo · Gas progresivo",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c2_brake",
+      "anchor_dist_m": 1397.0,
+      "trigger_lead_m": 185.0,
+      "category": "braking",
+      "corner_name": "Curva derecha media",
+      "spoken_text": "Apegate a la izquierda y frena fuerte para derecha media, segunda con trail braking al vertice.",
+      "hud_text": "Izquierda · Frena fuerte · 2ª · Trail braking derecha",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c3_brake",
+      "anchor_dist_m": 1805.0,
+      "trigger_lead_m": 130.0,
+      "category": "braking",
+      "corner_name": "Enlazada rapida derecha-izquierda",
+      "spoken_text": "Apegate a la izquierda, toque suave de freno para entrar enlazada derecha-izquierda, tercera.",
+      "hud_text": "Izquierda · Toque de freno · 3ª · Enlazada fluida",
+      "target_gear": 3,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c4_brake",
+      "anchor_dist_m": 2160.0,
+      "trigger_lead_m": 145.0,
+      "category": "braking",
+      "corner_name": "Horquilla derecha cerrada",
+      "spoken_text": "Apegate a la derecha y frena fuerte para horquilla cerrada a la derecha, primera y sal abierto a la izquierda.",
+      "hud_text": "Derecha · Frena fuerte · 1ª · Sal abierto izquierda",
+      "target_gear": 1,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c5_brake",
+      "anchor_dist_m": 2640.0,
+      "trigger_lead_m": 140.0,
+      "category": "trail_braking",
+      "corner_name": "Horquilla izquierda en bajada",
+      "spoken_text": "Apegate a la izquierda y frena girando en bajada para doble izquierda, primera con trail braking suave.",
+      "hud_text": "Izquierda · Frena en bajada · 1ª · Trail braking clave",
+      "target_gear": 1,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c5_exit",
+      "anchor_dist_m": 2790.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida horquilla bajada",
+      "spoken_text": "Sal pegado a la derecha acelerando recto hacia la recta trasera.",
+      "hud_text": "Sal pegado a derecha · Acelera recto",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c6_brake",
+      "anchor_dist_m": 3328.0,
+      "trigger_lead_m": 190.0,
+      "category": "braking",
+      "corner_name": "Curva rapida izquierda",
+      "spoken_text": "Apegate a la derecha y frena medio para curva a la izquierda, tercera y sal abierto a la derecha.",
+      "hud_text": "Derecha · Frena medio · 3ª · Sal a derecha",
+      "target_gear": 3,
+      "target_lateral": "right"
+    },
+    {
+      "cue_id": "c7_brake",
+      "anchor_dist_m": 3995.0,
+      "trigger_lead_m": 170.0,
+      "category": "braking",
+      "corner_name": "Curva derecha rapida",
+      "spoken_text": "Apegate a la izquierda y frena fuerte para curva a la derecha, segunda con trail braking.",
+      "hud_text": "Izquierda · Frena fuerte · 2ª · Trail braking derecha",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c7_exit",
+      "anchor_dist_m": 4160.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida derecha trasera",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c8_brake",
+      "anchor_dist_m": 4775.0,
+      "trigger_lead_m": 200.0,
+      "category": "braking",
+      "corner_name": "Ultima curva derecha",
+      "spoken_text": "Apegate a la izquierda y frena fuerte hacia la ultima derecha, segunda con traccion limpia.",
+      "hud_text": "Izquierda · Frena fuerte · 2ª · Sacrifica entrada por salida",
+      "target_gear": 2,
+      "target_lateral": "left"
+    },
+    {
+      "cue_id": "c8_exit",
+      "anchor_dist_m": 4980.0,
+      "trigger_lead_m": 50.0,
+      "category": "exit",
+      "corner_name": "Salida a recta principal",
+      "spoken_text": "Sal pegado al piano izquierdo acelerando a fondo hacia meta.",
+      "hud_text": "Sal al piano izquierdo · Gas a fondo",
+      "target_gear": 4,
+      "target_lateral": "left"
+    }
+  ]
+}
