@@ -4,24 +4,19 @@ from __future__ import annotations
 
 from datetime import datetime
 from pathlib import Path
-import threading
 import time
 import traceback
 
-from PySide6.QtCore import Qt, QTimer, Signal
+from PySide6.QtCore import Qt, QTimer
 from PySide6.QtWidgets import (
     QAbstractItemView,
     QCheckBox,
     QComboBox,
-    QFileDialog,
     QFrame,
-    QGridLayout,
     QHBoxLayout,
     QHeaderView,
-    QInputDialog,
     QLabel,
     QMainWindow,
-    QMessageBox,
     QPushButton,
     QScrollArea,
     QSlider,
@@ -33,9 +28,6 @@ from PySide6.QtWidgets import (
 
 from ..config import DEFAULT_CONFIG_PATH, AppConfig
 from ..engine.coach_engine import CoachEngine
-from ..guides.gemini_generator import generate_track_guide_with_gemini
-from ..laps.importers import import_reference_lap
-from ..laps.lapvault_sync import sync_lapvault
 from ..laps.rival_recorder import SessionRivalRecorder
 from ..laps.vehicle_classes import (
     CAR_CLASSES,
@@ -213,9 +205,6 @@ _OVERLAY_PRESETS: tuple[tuple[str, int, int], ...] = (
 class ControlPanelWindow(QMainWindow):
     """Ventana principal moderna para gestionar pistas por clase, overlay y audio."""
 
-    _gemini_done = Signal(bool, str)
-    _lapvault_done = Signal(bool, str)
-
     def __init__(
         self,
         config: AppConfig,
@@ -253,9 +242,6 @@ class ControlPanelWindow(QMainWindow):
         self.resize(980, 690)
         self.setMinimumSize(860, 580)
         self.setStyleSheet(_DARK_QSS)
-
-        self._gemini_done.connect(self._on_gemini_finished)
-        self._lapvault_done.connect(self._on_lapvault_finished)
 
         self._build_ui(initial_mode)
         self._refresh_track_library()
@@ -376,28 +362,6 @@ class ControlPanelWindow(QMainWindow):
         tracks_lay.addLayout(auto_row)
 
         left_col.addWidget(tracks_card, 1)
-
-        tools_card, tools_lay = self._make_card("Herramientas y guias")
-        tools_grid = QGridLayout()
-        tools_grid.setSpacing(8)
-        self._btn_test_audio = QPushButton("Probar audio (Beep + Voz)")
-        self._btn_test_audio.setObjectName("accentBtn")
-        self._btn_test_audio.clicked.connect(self._on_test_audio_clicked)
-        tools_grid.addWidget(self._btn_test_audio, 0, 0)
-
-        self._btn_import = QPushButton("Importar vuelta (.duckdb/.ld/.zip/.csv)")
-        self._btn_import.clicked.connect(self._on_import_clicked)
-        tools_grid.addWidget(self._btn_import, 0, 1)
-
-        self._btn_lapvault = QPushButton("Sincronizar LapVault")
-        self._btn_lapvault.clicked.connect(self._on_lapvault_clicked)
-        tools_grid.addWidget(self._btn_lapvault, 1, 0)
-
-        self._btn_gemini = QPushButton("Generar guia con Gemini")
-        self._btn_gemini.clicked.connect(self._on_gemini_clicked)
-        tools_grid.addWidget(self._btn_gemini, 1, 1)
-        tools_lay.addLayout(tools_grid)
-        left_col.addWidget(tools_card)
 
         cols.addLayout(left_col, 58)
 
@@ -656,14 +620,6 @@ class ControlPanelWindow(QMainWindow):
         if self._config_path is not None:
             self._config.save(self._config_path)
 
-    def _on_test_audio_clicked(self) -> None:
-        self._engine.beeper.play_step(3)
-        self._engine.voice.speak(
-            "Audio de Apex Coach funcionando correctamente.",
-            priority=3,
-            cooldown_s=0.0,
-        )
-
     def _switch_mode(self, mode: str) -> None:
         if self._provider is not None:
             self._provider.close()
@@ -721,98 +677,6 @@ class ControlPanelWindow(QMainWindow):
         self._overlay.set_opacity(val / 100.0)
         self._opacity_lbl.setText(f"Opacidad overlay: {val}%")
         self._save_config()
-
-    def _on_import_clicked(self) -> None:
-        file_path, _ = QFileDialog.getOpenFileName(
-            self,
-            "Seleccionar vuelta de telemetria rapida",
-            "",
-            "Telemetria LMU / MoTeC (*.duckdb *.ld *.zip *.csv *.json);;Todos (*.*)",
-        )
-        if not file_path:
-            return
-        try:
-            ref = import_reference_lap(Path(file_path))
-        except Exception as exc:
-            QMessageBox.critical(self, "Error importando vuelta", str(exc))
-            return
-
-        self._engine.load_reference_lap(ref, lock_reference=True)
-        self._chk_lock_ref.setChecked(True)
-        self._config.reference_lap_path = str(Path(file_path).resolve())
-        self._save_config()
-        QMessageBox.information(
-            self,
-            "Vuelta importada",
-            f"Cargada referencia '{ref.source_label}' para {ref.track_name} "
-            f"({ref.lap_time_s:.2f}s, {len(self._engine.braking_zones)} zonas de frenada).\n"
-            "Se activo el bloqueo de referencia para que tus vueltas no la sobrescriban.",
-        )
-
-    def _on_lapvault_clicked(self) -> None:
-        self._btn_lapvault.setEnabled(False)
-        self._btn_lapvault.setText("Sincronizando LapVault...")
-
-        def _worker() -> None:
-            try:
-                res = sync_lapvault()
-                circuits_txt = ", ".join(res.circuits_covered) if res.circuits_covered else "ninguno"
-                msg = (
-                    f"Descargadas: {res.downloaded} | Ya existentes: {res.skipped} | "
-                    f"Fallidas: {res.failed}\nCircuitos: {circuits_txt}"
-                )
-                if res.errors:
-                    msg += "\n\nDetalles:\n" + "\n".join(res.errors[:5])
-                self._lapvault_done.emit(True, msg)
-            except Exception as exc:
-                self._lapvault_done.emit(False, str(exc))
-
-        threading.Thread(target=_worker, daemon=True).start()
-
-    def _on_lapvault_finished(self, ok: bool, message: str) -> None:
-        self._btn_lapvault.setEnabled(True)
-        self._btn_lapvault.setText("Sincronizar LapVault")
-        if ok:
-            self._engine._loaded_track_key = ""
-            self._refresh_track_library()
-            QMessageBox.information(self, "LapVault sincronizado", message)
-        else:
-            QMessageBox.warning(self, "Error sincronizando LapVault", message)
-
-    def _on_gemini_clicked(self) -> None:
-        track, ok = QInputDialog.getText(
-            self,
-            "Generar guia con Gemini",
-            "Nombre del circuito de LMU (ej. Spa-Francorchamps, Le Mans, Imola):",
-        )
-        if not ok or not track.strip():
-            return
-
-        self._btn_gemini.setEnabled(False)
-        self._btn_gemini.setText("Generando guia con Gemini...")
-
-        def _worker() -> None:
-            try:
-                guide, out_path = generate_track_guide_with_gemini(track.strip())
-                self._gemini_done.emit(
-                    True,
-                    f"Guia '{guide.track_id}' guardada en:\n{out_path}\n"
-                    f"({len(guide.cues)} puntos de frenada y trazado).",
-                )
-            except Exception as exc:
-                self._gemini_done.emit(False, str(exc))
-
-        threading.Thread(target=_worker, daemon=True).start()
-
-    def _on_gemini_finished(self, ok: bool, message: str) -> None:
-        self._btn_gemini.setEnabled(True)
-        self._btn_gemini.setText("Generar guia con Gemini")
-        if ok:
-            self._engine._loaded_track_key = ""
-            self._refresh_track_library()
-            QMessageBox.information(self, "Guia generada", message)
-        else:
-            QMessageBox.warning(self, "No se pudo generar la guia", message)
 
     def _write_log(self, msg: str) -> None:
         if self._log_fp is None:
